@@ -57,26 +57,29 @@
 <body>
   <div class="container">
     <h1>Privacy Policy for Health Tracker</h1>
-    <p><strong>Effective Date:</strong> November 13, 2026</p>
-    <p><strong>Last Updated:</strong> November 13, 2026</p>
+    <p><strong>Effective Date:</strong> November 24, 2026</p>
+    <p><strong>Last Updated:</strong> December 10, 2026</p>
 
     <div class="disclaimer">
-      <strong>Medical Disclaimer:</strong> Health Tracker is designed strictly for general health, wellness, and self-tracking purposes. It is <strong>not</strong> a medical device, and the information presented (including BMI estimates, fasting timers, and exercise logs) is not intended to diagnose, treat, cure, or prevent any medical condition or provide medical advice. Always consult a qualified healthcare professional before making health-related decisions.
+      <strong>Medical Disclaimer:</strong> Health Tracker is designed strictly for general health, wellness, and self-tracking purposes. It is <strong>not</strong> a medical device, and the information presented (including BMI estimates, blood pressure classifications, cycle window predictions, fasting timers, and exercise logs) is not intended to diagnose, treat, cure, or prevent any medical condition or provide medical advice. Always consult a qualified healthcare professional before making health-related decisions.
     </div>
 
     <h2>1. Data Collection and Storage</h2>
     <p>Health Tracker is built with your privacy as a foundational principle:</p>
     <ul>
-      <li><strong>All data stays on your device:</strong> All health metrics you log (water intake, sleep hours, exercise duration, body weight, mood, fasting timer progress, and height) are stored locally in your device's isolated storage (AsyncStorage).</li>
-      <li><strong>Zero data collection:</strong> We do not operate user accounts, cloud databases, analytics servers, or tracking pixels. We do not collect, read, or process your personal information.</li>
-      <li><strong>Zero data sharing:</strong> Because no data leaves your device, none of your personal or health information is ever transmitted, shared, sold, or disclosed to third parties or service providers.</li>
+      <li><strong>All data stays on your device:</strong> All health and wellness data you log—including water intake, sleep hours, exercise duration, body weight, height, step counts, daily habits, mood ratings and journal notes, meals and calorie logs (including optional local meal photos), medications and supplements, blood pressure and pulse readings, doctor visit notes, period/cycle tracking estimates, fasting timer progress, app lock PIN, and display/unit preferences—is stored locally on your device using isolated local storage (AsyncStorage) and local file URIs.</li>
+      <li><strong>Zero server collection:</strong> We do not operate user accounts, cloud databases, external APIs, analytics servers, or tracking pixels. We do not collect, transmit, read, or process your personal or health information.</li>
+      <li><strong>User-initiated sharing &amp; exports only:</strong> Features such as JSON/CSV data export, backup &amp; restore, Weekly Recap, and Buddy Mode run entirely offline on your device. Data is only shared outside the app when you explicitly tap a share or export action and choose a destination via your device's native share sheet.</li>
     </ul>
 
     <h2>2. App Permissions</h2>
-    <p>Health Tracker requests only the bare minimum system access required for core offline utilities:</p>
+    <p>Health Tracker requests only the permissions needed for optional on-device features:</p>
     <ul>
-      <li><strong>Vibration (android.permission.VIBRATION):</strong> Used exclusively to provide haptic feedback when the exercise timer countdown finishes. No personal data is accessed or stored.</li>
-      <li><strong>No location, camera, microphone, or storage permissions</strong> are requested or used.</li>
+      <li><strong>Vibration (<code>android.permission.VIBRATION</code>):</strong> Used to provide haptic feedback when timers finish.</li>
+      <li><strong>Photo Library (Optional):</strong> Requested only if you choose to attach a photo to a meal entry. Selected images remain stored as local device file URIs and are never uploaded anywhere.</li>
+      <li><strong>Notifications (Optional):</strong> Requested only if you enable local water or medication/supplement reminders. Reminders are scheduled locally on your device.</li>
+      <li><strong>Biometric Authentication (Optional, Development Builds):</strong> If supported and enabled by you, your device's native biometric prompt (Fingerprint / Face ID) is used locally to unlock the app. Health Tracker never accesses or stores raw biometric data.</li>
+      <li><strong>No location tracking or microphone access</strong> is requested or used.</li>
     </ul>
 
     <h2>3. Advertisements and Analytics</h2>
@@ -85,8 +88,8 @@
     <h2>4. Data Retention and Deletion</h2>
     <p>Because your data is stored exclusively on your device, you maintain 100% control over your data at all times:</p>
     <ul>
-      <li>You can delete all your logged data instantly at any time from within the app by navigating to the <strong>Goals</strong> tab and tapping <strong>"Clear all data"</strong>.</li>
-      <li>Uninstalling the app from your device will permanently erase all stored application data.</li>
+      <li>You can export a backup of your data or delete all logged data instantly at any time from within the app by navigating to the <strong>Goals</strong> tab and tapping <strong>"Clear all data"</strong>.</li>
+      <li>Uninstalling the app from your device will permanently erase all locally stored application data.</li>
     </ul>
 
     <h2>5. Children's Privacy</h2>
